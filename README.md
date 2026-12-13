@@ -4,14 +4,12 @@
 
 I’ve spent 10+ years building backend systems for real-time trading, digital subscriptions, and enterprise software. My current focus is AI infrastructure. I build the services that decide who can use a model, how much a request can cost, and how teams can understand what happened afterward.
 
-## AI engineering at Fronis
+## AI infrastructure I’ve built
 
-Fronis helps organizations manage how their applications use large language models. My work spans the path from an incoming request to the usage report a team sees.
-
-- **Model gateway.** I added streaming support for OpenAI and Anthropic and extended support for Gemini and Amazon Bedrock, including media inputs and tool calls.
-- **Access and spending controls.** I built budget checks across organizations, teams, workflows, and users. The gateway reserves estimated costs before a model call and reconciles them with actual usage afterward.
-- **Semantic caching.** I optimized how the gateway retrieves a previous answer when a similar request qualifies for reuse, avoiding another model call.
-- **Usage analytics.** I added prompt classification, tool-call tracking, and conversational analytics so teams can investigate questions like *Which workflows used the most tokens this week?* Results respect each user’s access permissions.
+- Added streaming responses for OpenAI and Anthropic to a multi-provider gateway and extended Gemini and Amazon Bedrock integrations to handle media inputs and tool calls.
+- Implemented budget controls for organizations, teams, workflows, and individual users. The gateway reserves the estimated cost before each model call and reconciles it with actual usage afterward.
+- Optimized semantic cache lookups so similar requests can reuse an eligible answer and skip a model call.
+- Built prompt classification, tool-call tracking, and a chat interface for usage analytics. Teams can ask *Which workflows used the most tokens this week?* and see results scoped to their permissions.
 
 ## Selected experience
 
