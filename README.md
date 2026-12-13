@@ -8,7 +8,6 @@ I’ve spent 10+ years building backend systems for real-time trading, digital s
 
 - Added streaming responses for OpenAI and Anthropic to a multi-provider gateway and extended Gemini and Amazon Bedrock integrations to handle media inputs and tool calls.
 - Implemented budget controls for organizations, teams, workflows, and individual users. The gateway reserves the estimated cost before each model call and reconciles it with actual usage afterward.
-- Optimized semantic cache lookups so similar requests can reuse an eligible answer and skip a model call.
 - Built prompt classification, tool-call tracking, and a chat interface for usage analytics. Teams can ask *Which workflows used the most tokens this week?* and see results scoped to their permissions.
 
 ## Selected experience
